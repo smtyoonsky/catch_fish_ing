@@ -135,6 +135,17 @@
 | place-muuido.jpg | Ken Eckert | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Cabana_at_Hanagae_Beach,_Muuido.jpg) |
 | place-geomundo.jpg | Gupdaal | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Geomundo_and_Baekdo_from_Bultanbong.jpg) |
 | place-janghohang.jpg | 우한길(HK Woo) | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:%ED%95%9C%EA%B5%AD%EC%9D%98_%EB%82%98%ED%8F%B4%EB%A6%AC_%EC%9E%A5%ED%98%B8_-_panoramio.jpg) |
+| gear-hooks.jpg | daniel jaeger | CC BY-SA 2.5 | [Commons](https://commons.wikimedia.org/wiki/File:Fishing_hooks_on_white_surface.jpg) |
+| gear-hooks2.jpg | Wikimedia Commons(작가 미기재) | 공개 도메인 | [Commons](https://commons.wikimedia.org/wiki/File:FishHooks.JPG) |
+| gear-swivel2.jpg | Raboe001 | CC BY-SA 2.5 | [Commons](https://commons.wikimedia.org/wiki/File:Angeln_zubehoer_wirbel_02.jpg) |
+| gear-splitshot.jpg | Mx. Granger | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Split_shot_1.jpg) |
+| gear-floats.jpg | Tomomarusan | CC BY 2.5 | [Commons](https://commons.wikimedia.org/wiki/File:Floaters(fishing).JPG) |
+| gear-floats2.jpg | User:JrawX | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Fishing_floats.png) |
+| gear-chemi.jpg | Snow64 | 공개 도메인 | [Commons](https://commons.wikimedia.org/wiki/File:Chemical-light01.jpg) |
+| gear-line.jpg | George Chernilevsky | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Fishing_lines_2025_G1.jpg) |
+| gear-spinning.jpg | JaredMcKenzie | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:A_3000_sized_spinning_reel.jpg) |
+| gear-baitcast.jpg | Petey21 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Abu_Garcia_Ambassadeur_baitcasting_reel.jpg) |
+| gear-guides.jpg | Drakedm09 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Fujiguides.jpg) |
 
 일부 사진은 한국에서 촬영된 정확히 같은 활동/종의 사진을 Commons에서 찾지 못해, 같은 종·근연종의 해외 사진으로 대체했습니다(페이지 캡션에 "근연종"·"해외 사례"로 표시).
 
