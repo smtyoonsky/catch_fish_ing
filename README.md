@@ -146,6 +146,13 @@
 | gear-spinning.jpg | JaredMcKenzie | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:A_3000_sized_spinning_reel.jpg) |
 | gear-baitcast.jpg | Petey21 | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Abu_Garcia_Ambassadeur_baitcasting_reel.jpg) |
 | gear-guides.jpg | Drakedm09 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Fujiguides.jpg) |
+| safety-lifevest.jpg | Daderot | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Life_vests_-_Arlington,_MA.jpg) |
+| safety-tetrapod.jpg | そらみみ (Soramimi) | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Coast_and_tetrapods_from_breakwater_of_Chatan_Sunset_Beach.JPG) |
+| safety-pier.jpg | NevinThompson | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Concrete_pier_on_Tsuruga_Bay_with_anglers,_May_2016.jpg) |
+| safety-coastguard.jpg | 95016maphack | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Korea_Coast_Guard_1005.jpg) |
+| handling-ice.jpg | Daderot | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Fish_on_ice_-_Massachusetts_-_01.jpg) |
+| handling-thermometer.jpg | Tony Webster | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Rubbermaid_R80DC_Refrigerator_Freezer_Thermometer_(40251799920).jpg) |
+| handling-hoe.jpg | ebifry | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Korean.food-Hoe-02.jpg) |
 
 일부 사진은 한국에서 촬영된 정확히 같은 활동/종의 사진을 Commons에서 찾지 못해, 같은 종·근연종의 해외 사진으로 대체했습니다(페이지 캡션에 "근연종"·"해외 사례"로 표시).
 
