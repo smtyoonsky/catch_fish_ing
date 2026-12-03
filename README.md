@@ -153,6 +153,9 @@
 | handling-ice.jpg | Daderot | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Fish_on_ice_-_Massachusetts_-_01.jpg) |
 | handling-thermometer.jpg | Tony Webster | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Rubbermaid_R80DC_Refrigerator_Freezer_Thermometer_(40251799920).jpg) |
 | handling-hoe.jpg | ebifry | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Korean.food-Hoe-02.jpg) |
+| tidalflat-fiddlercrab.jpg | lumoplank | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Suncheon_Bay_Natural_Reserve_-_SuncheonBNG2975.jpg) |
+| tidalflat-mudskipper.jpg | Pekachu | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mutsugoro_pair_Higashiyoka_coast.JPG) |
+| diving-buoy.jpg | Calcineur | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bou%C3%A9e_de_chasse_sous_marine.jpg) |
 
 일부 사진은 한국에서 촬영된 정확히 같은 활동/종의 사진을 Commons에서 찾지 못해, 같은 종·근연종의 해외 사진으로 대체했습니다(페이지 캡션에 "근연종"·"해외 사례"로 표시).
 
